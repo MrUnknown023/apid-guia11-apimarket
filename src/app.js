@@ -1,4 +1,4 @@
-import express from 'express';
+1import express from 'express';
 import marketRoutes from './routes/market.routes.js'
 
 const app=express()
@@ -15,8 +15,8 @@ app.use((req, res, next) => {
   res.status(404).json({
     message: "Favor realizar pruebas en los siguientes endpoints:",
     endpoints: [
-      "https://apimarket-production-10e5.up.railway.app/usuarios",
-      "https://apimarket-production-10e5.up.railway.app/productos"
+      "http://apid-guia11-apimarket-production.up.railway.app/usuarios",
+      "http://apid-guia11-apimarket-production.up.railway.app/productos"
     ]
   });
 });
